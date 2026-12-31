@@ -8,10 +8,8 @@
 
 <br/>
 
-<a href="https://x.com/your-handle"><img src="https://img.shields.io/badge/X-07050C?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 <a href="https://github.com/abdullahalrabea"><img src="https://img.shields.io/badge/GitHub-A66CCD?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://heyyappa.com"><img src="https://img.shields.io/badge/Yappa-C59BFF?style=for-the-badge&logoColor=07050C" alt="Yappa" /></a>
-<a href="https://junohauz.xyz"><img src="https://img.shields.io/badge/Junohauz-07050C?style=for-the-badge&logoColor=white" alt="Junohauz" /></a>
+
 
 <br/><br/>
 
@@ -33,8 +31,10 @@ const Abdullah_alrabea = {
     "Consumer Technology",
     "AI & Creative Technology",
     "3D Wearable Fashion",
-    "Onchain Products",
-    "Neurotechnology"
+    "Generative AI",
+    "AI Agents",
+    "LLM"
+    "Machine Learning"
   ],
   languages: ["TypeScript", "JavaScript", "Move", "ATC Radio English"],
   philosophy: "Make useful things, then make them fun and fundable."
@@ -43,9 +43,6 @@ const Abdullah_alrabea = {
 
 <em>✏️ A sentence about you and what you do.</em>
 
-<em>✏️ A sentence about you and what you do.</em>
-
-<em>✏️ A sentence about you and what you do.</em>
 
 > nobody owns a fox.
 
